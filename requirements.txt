@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+redis
+httpx
+pydantic-settings
+pytest
+requests
